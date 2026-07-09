@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:deepwiki.com)",
+      "Read(//d/ESP-IDF/v6.0.1/esp-idf/**)",
+      "Read(//c/Users/35895/**)",
+      "Bash(git clone *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(ls \"d:/ESP32_Projects/esp-who-ref/\" 2>/dev/null | head -30; echo \"===\"; if [ -d \"d:/ESP32_Projects/esp-who-ref\" ]; then echo \"Directory exists, checking contents...\"; find \"d:/ESP32_Projects/esp-who-ref\" -maxdepth 1 -type f | sort; fi)",
+      "Read(//d/ESP32_Projects/esp-who-ref/**)",
+      "Read(//d/ESP32_Projects/esp-who-ref/components/who_detect/**)",
+      "Read(//d/ESP32_Projects/esp-who-ref/examples/human_face_recognition/main/**)"
+    ]
+  }
+}

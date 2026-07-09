@@ -1,0 +1,6 @@
+dependencies:
+  idf: '>=5.3'
+description: ESP LCD ST7701S (MIPI DSI, 1-lane)
+targets:
+- esp32p4
+version: 1.0.0

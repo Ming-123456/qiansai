@@ -1,0 +1,146 @@
+T581C 000:238.515   SEGGER J-Link V8.10e Log File
+T581C 000:238.715   DLL Compiled: Oct 30 2024 17:37:00
+T581C 000:238.732   Logging started @ 2026-07-08 13:27
+T581C 000:238.746   Process: D:\Program Files\Keil_v5\UV4\UV4.exe
+T581C 000:238.761 - 238.759ms
+T581C 000:238.781 JLINK_SetWarnOutHandler(...)
+T581C 000:238.795 - 0.016ms
+T581C 000:238.812 JLINK_OpenEx(...)
+T581C 000:245.099   Firmware: J-Link ARM-OB STM32 compiled Aug 22 2012 19:52:04
+T581C 000:245.966   Firmware: J-Link ARM-OB STM32 compiled Aug 22 2012 19:52:04
+T581C 000:247.838   Hardware: V7.00
+T581C 000:247.875   S/N: 20090928
+T581C 000:247.895   OEM: SEGGER
+T581C 000:247.915   Feature(s): RDI,FlashDL,FlashBP,JFlash,GDB
+T581C 000:248.298   Bootloader: (FW returned invalid version)
+T581C 000:249.139   TELNET listener socket opened on port 19021
+T581C 000:249.256   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T581C 000:249.404   WEBSRV Webserver running on local port 19080
+T581C 000:249.556   Looking for J-Link GUI Server exe at: D:\Program Files\Keil_v5\ARM\Segger\JLinkGUIServer.exe
+T581C 000:249.598   Looking for J-Link GUI Server exe at: D:\Program Files\JLink_V810e\JLinkGUIServer.exe
+T581C 000:249.620   Forking J-Link GUI Server: D:\Program Files\JLink_V810e\JLinkGUIServer.exe
+T581C 000:252.629   J-Link GUI Server info: "J-Link GUI server V8.10e "
+T581C 000:253.025 - 14.206ms returns "O.K."
+T581C 000:253.063 JLINK_GetEmuCaps()
+T581C 000:253.080 - 0.015ms returns 0x88EA5833
+T581C 000:253.096 JLINK_TIF_GetAvailable(...)
+T581C 000:253.423 - 0.325ms
+T581C 000:253.458 JLINK_SetErrorOutHandler(...)
+T581C 000:253.472 - 0.013ms
+T581C 000:253.505 JLINK_ExecCommand("ProjectFile = "C:\Users\35895\Desktop\f103Motor\f103Motor\MDK-ARM\JLinkSettings.ini"", ...). 
+T581C 000:268.122   Ref file found at: D:\Program Files\Keil_v5\ARM\Segger\JLinkDevices.ref
+T581C 000:268.264   REF file references invalid XML file: D:\Program Files\JLink_V810e\JLinkDevices.xml
+T581C 000:269.918 - 16.412ms returns 0x00
+T581C 000:269.959 JLINK_ExecCommand("Device = STM32F103C8", ...). 
+T581C 000:270.224   Device "STM32F103C8" selected.
+T581C 000:270.644 - 0.670ms returns 0x00
+T581C 000:270.664 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T581C 000:270.684   ERROR: Unknown command
+T581C 000:270.703 - 0.024ms returns 0x01
+T581C 000:270.718 JLINK_GetHardwareVersion()
+T581C 000:270.733 - 0.012ms returns 70000
+T581C 000:270.746 JLINK_GetDLLVersion()
+T581C 000:270.759 - 0.013ms returns 81005
+T581C 000:270.773 JLINK_GetOEMString(...)
+T581C 000:270.787 JLINK_GetFirmwareString(...)
+T581C 000:270.801 - 0.013ms
+T581C 000:270.818 JLINK_GetDLLVersion()
+T581C 000:270.832 - 0.014ms returns 81005
+T581C 000:270.846 JLINK_GetCompileDateTime()
+T581C 000:270.860 - 0.013ms
+T581C 000:270.877 JLINK_GetFirmwareString(...)
+T581C 000:270.891 - 0.014ms
+T581C 000:270.906 JLINK_GetHardwareVersion()
+T581C 000:270.920 - 0.013ms returns 70000
+T581C 000:270.934 JLINK_GetSN()
+T581C 000:270.948 - 0.013ms returns 20090928
+T581C 000:270.963 JLINK_GetOEMString(...)
+T581C 000:270.979 JLINK_TIF_Select(JLINKARM_TIF_JTAG)
+T581C 000:273.303 - 2.323ms returns 0x00
+T581C 000:273.338 JLINK_HasError()
+T581C 000:273.358 JLINK_SetSpeed(5000)
+T581C 000:273.653 - 0.296ms
+T581C 000:274.033 JLINK_HasError()
+T581C 000:274.056 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T581C 000:274.070 - 0.013ms returns JLINKARM_RESET_TYPE_NORMAL
+T581C 000:274.086 JLINK_Reset()
+T581C 000:274.388   InitTarget() start
+T581C 000:274.415    J-Link Script File: Executing InitTarget()
+T581C 000:274.699   JTAG selected. Identifying JTAG Chain...
+T581C 000:276.496   Could not measure total IR len. TDO is constant high.
+T581C 000:277.196   Error: Scanning JTAG chain failed.
+T581C 000:277.274   Can not attach to CPU. Trying connect under reset.
+T581C 000:328.204   JTAG selected. Identifying JTAG Chain...
+T581C 000:330.746   Could not measure total IR len. TDO is constant high.
+T581C 000:331.488   Error: Scanning JTAG chain failed.
+T581C 000:331.518   Connecting to CPU via connect under reset failed.
+T581C 000:382.967   InitTarget() end - Took 108ms
+T581C 000:383.035   Connect failed. Resetting via Reset pin and trying again.
+T581C 000:445.627   InitTarget() start
+T581C 000:445.746    J-Link Script File: Executing InitTarget()
+T581C 000:446.366   JTAG selected. Identifying JTAG Chain...
+T581C 000:448.491   Could not measure total IR len. TDO is constant high.
+T581C 000:449.154   Error: Scanning JTAG chain failed.
+T581C 000:449.212   Can not attach to CPU. Trying connect under reset.
+T581C 000:500.019   JTAG selected. Identifying JTAG Chain...
+T581C 000:502.514   Could not measure total IR len. TDO is constant high.
+T581C 000:503.242   Error: Scanning JTAG chain failed.
+T581C 000:503.270   Connecting to CPU via connect under reset failed.
+T581C 000:553.712   InitTarget() end - Took 107ms
+T581C 000:553.823 - 279.735ms
+T581C 000:553.876 JLINK_GetIdData(pIdData)
+T581C 000:554.510   InitTarget() start
+T581C 000:554.594    J-Link Script File: Executing InitTarget()
+T581C 000:555.051   JTAG selected. Identifying JTAG Chain...
+T581C 000:557.095   Could not measure total IR len. TDO is constant high.
+T581C 000:557.784   Error: Scanning JTAG chain failed.
+T581C 000:557.868   Can not attach to CPU. Trying connect under reset.
+T581C 000:609.711   JTAG selected. Identifying JTAG Chain...
+T581C 000:611.699   Could not measure total IR len. TDO is constant high.
+T581C 000:612.440   Error: Scanning JTAG chain failed.
+T581C 000:612.468   Connecting to CPU via connect under reset failed.
+T581C 000:663.665   InitTarget() end - Took 109ms
+T581C 000:663.728   Connect failed. Resetting via Reset pin and trying again.
+T581C 000:725.280   InitTarget() start
+T581C 000:725.337    J-Link Script File: Executing InitTarget()
+T581C 000:725.642   JTAG selected. Identifying JTAG Chain...
+T581C 000:727.758   Could not measure total IR len. TDO is constant high.
+T581C 000:728.350   Error: Scanning JTAG chain failed.
+T581C 000:728.378   Can not attach to CPU. Trying connect under reset.
+T581C 000:779.692   JTAG selected. Identifying JTAG Chain...
+T581C 000:781.836   Could not measure total IR len. TDO is constant high.
+T581C 000:782.447   Error: Scanning JTAG chain failed.
+T581C 000:782.475   Connecting to CPU via connect under reset failed.
+T581C 000:833.731   InitTarget() end - Took 108ms
+T581C 000:833.839 - 279.963ms
+T581C 000:833.892 JLINK_GetIdData(pIdData)
+T581C 000:834.391   InitTarget() start
+T581C 000:834.469    J-Link Script File: Executing InitTarget()
+T581C 000:834.963   JTAG selected. Identifying JTAG Chain...
+T581C 000:837.083   Could not measure total IR len. TDO is constant high.
+T581C 000:837.777   Error: Scanning JTAG chain failed.
+T581C 000:837.835   Can not attach to CPU. Trying connect under reset.
+T581C 000:889.082   JTAG selected. Identifying JTAG Chain...
+T581C 000:891.242   Could not measure total IR len. TDO is constant high.
+T581C 000:891.963   Error: Scanning JTAG chain failed.
+T581C 000:891.990   Connecting to CPU via connect under reset failed.
+T581C 000:942.365   InitTarget() end - Took 107ms
+T581C 000:942.470   Connect failed. Resetting via Reset pin and trying again.
+T581C 001:004.206   InitTarget() start
+T581C 001:004.310    J-Link Script File: Executing InitTarget()
+T581C 001:004.763   JTAG selected. Identifying JTAG Chain...
+T581C 001:006.907   Could not measure total IR len. TDO is constant high.
+T581C 001:007.616   Error: Scanning JTAG chain failed.
+T581C 001:007.655   Can not attach to CPU. Trying connect under reset.
+T581C 001:058.330   JTAG selected. Identifying JTAG Chain...
+T581C 001:060.776   Could not measure total IR len. TDO is constant high.
+T581C 001:061.663   Error: Scanning JTAG chain failed.
+T581C 001:061.692   Connecting to CPU via connect under reset failed.
+T581C 001:112.433   InitTarget() end - Took 108ms
+T581C 001:112.553 - 278.661ms
+T581C 001:123.850 JLINK_GetFirmwareString(...)
+T581C 001:123.889 - 0.039ms
+T581C 012:925.029 JLINK_Close()
+T581C 012:936.010 - 10.980ms
+T581C 012:936.077   
+T581C 012:936.104   Closed
